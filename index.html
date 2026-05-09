@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_0899c3e1604325451933212f4c427041 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_0899c3e1604325451933212f4c427041" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_0899c3e1604325451933212f4c427041 = L.map(
+                "map_0899c3e1604325451933212f4c427041",
+                {
+                    center: [13.8476, 100.5696],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 15,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_52fdee5b2134e40676250960b3a47ccb = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_52fdee5b2134e40676250960b3a47ccb.addTo(map_0899c3e1604325451933212f4c427041);
+        
+    
+            var tile_layer_4ec537ee8b2697cf9a675dcbd04af322 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_4ec537ee8b2697cf9a675dcbd04af322.addTo(map_0899c3e1604325451933212f4c427041);
+        
+    
+            var tile_layer_698d9304970ca5285122d070cd049671 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_698d9304970ca5285122d070cd049671.addTo(map_0899c3e1604325451933212f4c427041);
+        
+    
+            var tile_layer_0e1cd7eb997404fbedb4ee628c0e6f2a = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_0e1cd7eb997404fbedb4ee628c0e6f2a.addTo(map_0899c3e1604325451933212f4c427041);
+        
+    
+            var tile_layer_ed9b0b99748f49e3dd24ac5a4f3ac761 = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Esri",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_ed9b0b99748f49e3dd24ac5a4f3ac761.addTo(map_0899c3e1604325451933212f4c427041);
+        
+    
+            var marker_aac1ab001ef04ac9bde948612369c45d = L.marker(
+                [13.8476, 100.5696],
+                {
+}
+            ).addTo(map_0899c3e1604325451933212f4c427041);
+        
+    
+            var icon_fea87964296ca3307af88e604aad1242 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "university",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8914bbdfbd07618cf62c747fc692b1c9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2ef27b8b95eca9d5cb064145a16fc20a = $(`<div id="html_2ef27b8b95eca9d5cb064145a16fc20a" style="width: 100.0%; height: 100.0%;">มหาวิทยาลัยเกษตรศาสตร์ (Kasetsart University)</div>`)[0];
+                popup_8914bbdfbd07618cf62c747fc692b1c9.setContent(html_2ef27b8b95eca9d5cb064145a16fc20a);
+            
+        
+
+        marker_aac1ab001ef04ac9bde948612369c45d.bindPopup(popup_8914bbdfbd07618cf62c747fc692b1c9)
+        ;
+
+        
+    
+    
+            marker_aac1ab001ef04ac9bde948612369c45d.bindTooltip(
+                `<div>
+                     KU
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_aac1ab001ef04ac9bde948612369c45d.setIcon(icon_fea87964296ca3307af88e604aad1242);
+            
+    
+            var marker_73065798837e7db202e2ee159ed7682a = L.marker(
+                [13.8485, 100.5725],
+                {
+}
+            ).addTo(map_0899c3e1604325451933212f4c427041);
+        
+    
+            var icon_4cc7c2b9752c000ebb0a4f15d1bb4d65 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "leaf",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_769191c236e22092fcaff77933df6b96 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3a3f91c86b83ff230563bfa9c0c7df2a = $(`<div id="html_3a3f91c86b83ff230563bfa9c0c7df2a" style="width: 100.0%; height: 100.0%;">สระพระพิรุณ - จุดพักผ่อนใจกลาง มอ</div>`)[0];
+                popup_769191c236e22092fcaff77933df6b96.setContent(html_3a3f91c86b83ff230563bfa9c0c7df2a);
+            
+        
+
+        marker_73065798837e7db202e2ee159ed7682a.bindPopup(popup_769191c236e22092fcaff77933df6b96)
+        ;
+
+        
+    
+    
+            marker_73065798837e7db202e2ee159ed7682a.bindTooltip(
+                `<div>
+                     สระพระพิรุณ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_73065798837e7db202e2ee159ed7682a.setIcon(icon_4cc7c2b9752c000ebb0a4f15d1bb4d65);
+            
+    
+            var marker_40008e41a3ac4ba7653a8c318d4eb853 = L.marker(
+                [13.8455, 100.5685],
+                {
+}
+            ).addTo(map_0899c3e1604325451933212f4c427041);
+        
+    
+            var icon_3c42d67b10b74d5c5e663079c01d71ef = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "orange",
+  "iconColor": "white",
+  "icon": "shopping-basket",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_278576b0108f50d307afe3c7b89569aa = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6cd095f7a0c12b2e9380a2387c91c4e6 = $(`<div id="html_6cd095f7a0c12b2e9380a2387c91c4e6" style="width: 100.0%; height: 100.0%;">โรงอาหารกลาง (บาร์ใหม่) - อาหารอร่อยราคาประหยัด</div>`)[0];
+                popup_278576b0108f50d307afe3c7b89569aa.setContent(html_6cd095f7a0c12b2e9380a2387c91c4e6);
+            
+        
+
+        marker_40008e41a3ac4ba7653a8c318d4eb853.bindPopup(popup_278576b0108f50d307afe3c7b89569aa)
+        ;
+
+        
+    
+    
+            marker_40008e41a3ac4ba7653a8c318d4eb853.bindTooltip(
+                `<div>
+                     ของกินใน มอ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_40008e41a3ac4ba7653a8c318d4eb853.setIcon(icon_3c42d67b10b74d5c5e663079c01d71ef);
+            
+    
+            var marker_f8dce5bcb5250a1156e22d8673795ba6 = L.marker(
+                [13.849, 100.5635],
+                {
+}
+            ).addTo(map_0899c3e1604325451933212f4c427041);
+        
+    
+            var icon_36b9d462b1c380faab6835efe3989d2b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "cutlery",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_845c6f3437092f99fb825570e9bd5ce2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ecd45da34a3d4a45e7c319380acbcc29 = $(`<div id="html_ecd45da34a3d4a45e7c319380acbcc29" style="width: 100.0%; height: 100.0%;">ฝั่งงามวงศ์วาน - ของกินเยอะมากหลังเลิกเรียน</div>`)[0];
+                popup_845c6f3437092f99fb825570e9bd5ce2.setContent(html_ecd45da34a3d4a45e7c319380acbcc29);
+            
+        
+
+        marker_f8dce5bcb5250a1156e22d8673795ba6.bindPopup(popup_845c6f3437092f99fb825570e9bd5ce2)
+        ;
+
+        
+    
+    
+            marker_f8dce5bcb5250a1156e22d8673795ba6.bindTooltip(
+                `<div>
+                     ของกินรอบ มอ
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f8dce5bcb5250a1156e22d8673795ba6.setIcon(icon_36b9d462b1c380faab6835efe3989d2b);
+            
+    
+            var marker_ce9fae87a88e208293f71506181c7ce0 = L.marker(
+                [13.8425, 100.5705],
+                {
+}
+            ).addTo(map_0899c3e1604325451933212f4c427041);
+        
+    
+            var icon_029333a412ad95a0b8704b2da2b2899a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "purple",
+  "iconColor": "white",
+  "icon": "soccer-ball-o",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_67ba5a4be09395875af8e5e87c0b1ca9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_36d8d5dc6816ff74892cbfd2eb1ac8b9 = $(`<div id="html_36d8d5dc6816ff74892cbfd2eb1ac8b9" style="width: 100.0%; height: 100.0%;">สนามอินทรีฯ - วิ่งออกกำลังกายและแข่งกีฬา</div>`)[0];
+                popup_67ba5a4be09395875af8e5e87c0b1ca9.setContent(html_36d8d5dc6816ff74892cbfd2eb1ac8b9);
+            
+        
+
+        marker_ce9fae87a88e208293f71506181c7ce0.bindPopup(popup_67ba5a4be09395875af8e5e87c0b1ca9)
+        ;
+
+        
+    
+    
+            marker_ce9fae87a88e208293f71506181c7ce0.bindTooltip(
+                `<div>
+                     สนามกีฬากลาง
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ce9fae87a88e208293f71506181c7ce0.setIcon(icon_029333a412ad95a0b8704b2da2b2899a);
+            
+    
+            var layer_control_fa0e2b02976b017f9e0dbb835bf599d7_layers = {
+                base_layers : {
+                    "openstreetmap" : tile_layer_52fdee5b2134e40676250960b3a47ccb,
+                    "\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e16\u0e19\u0e19\u0e1b\u0e01\u0e15\u0e34" : tile_layer_4ec537ee8b2697cf9a675dcbd04af322,
+                    "\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e2a\u0e35\u0e02\u0e32\u0e27" : tile_layer_698d9304970ca5285122d070cd049671,
+                    "\u0e41\u0e1c\u0e19\u0e17\u0e35\u0e48\u0e2a\u0e35\u0e14\u0e33" : tile_layer_0e1cd7eb997404fbedb4ee628c0e6f2a,
+                    "\u0e20\u0e32\u0e1e\u0e14\u0e32\u0e27\u0e40\u0e17\u0e35\u0e22\u0e21 (Esri)" : tile_layer_ed9b0b99748f49e3dd24ac5a4f3ac761,
+                },
+                overlays :  {
+                },
+            };
+            let layer_control_fa0e2b02976b017f9e0dbb835bf599d7 = L.control.layers(
+                layer_control_fa0e2b02976b017f9e0dbb835bf599d7_layers.base_layers,
+                layer_control_fa0e2b02976b017f9e0dbb835bf599d7_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_0899c3e1604325451933212f4c427041);
+
+        
+</script>
+</html>
